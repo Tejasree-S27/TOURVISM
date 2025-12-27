@@ -1,0 +1,2 @@
+- Add placeholder images to the three feature cards in Home.jsx
+- Update Home.css to style the images properly
